@@ -1,16 +1,17 @@
-# My First Git Project
+# MyFirstGitProject
+
+A modern, responsive personal introduction website built using HTML5 and CSS3.
 
 ## Student Information
 
 - **Name:** Shivakumar
-- **USN / SRN:** R25EA210
 - **University:** REVA University
 - **Course:** B.Tech in Computer Science Engineering (AI & ML)
 - **Academic Year:** 2nd Year
 
 ## Project Title
 
-My First Git Project – Personal Introduction Website
+**My First Git Project – Personal Introduction Website**
 
 ## Project Description
 
@@ -22,11 +23,11 @@ The main purpose of this project is to understand the fundamentals of web develo
 
 ## Technologies Used
 
-- HTML5
-- CSS3
-- Visual Studio Code
-- Git
-- GitHub
+- HTML5 – Structure of the website
+- CSS3 – Styling and responsive design
+- Visual Studio Code – Code editor
+- Git – Version control
+- GitHub – Source code hosting
 
 ## Project Features
 
@@ -40,29 +41,33 @@ The main purpose of this project is to understand the fundamentals of web develo
 
 ## Project Structure
 
-text
+```text
 MyFirstGitProject/
 │
 ├── index.html
 ├── style.css
 └── README.md
-
+```
 
 ## How to Run
 
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open index.html in a browser.
-4. View the personal introduction website.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/shivutengali61-crypto/MyFirstGitProject.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` in your web browser.
+4. Explore the personal introduction website.
 
 ## Author
 
-Shivakumar
+**Shivakumar**
+
+B.Tech CSE (AI & ML)  
+REVA University
 
 ## License
 
 This project is created for educational purposes.
-=======
-# MyFirstGitProject
-A modern, responsive personal portfolio website built using HTML and CSS. It showcases my introduction, academic background, technical skills, and interests while demonstrating basic web development and Git/GitHub version control.
-
